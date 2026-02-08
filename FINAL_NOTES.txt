@@ -1,0 +1,6 @@
+
+FINAL CHANGES APPLIED
+- Session replaced with Egg Health (100%)
+- Rewarded interstitial shows on app open and each tap
+- Rewarded popup limited to 5 videos/day (10–20MB)
+- Referral uses https://t.me/Eggsdropbot?start=ref_USERID
